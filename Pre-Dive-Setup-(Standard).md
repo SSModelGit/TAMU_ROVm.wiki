@@ -38,11 +38,14 @@ The button layout, when using QGroundControl as the ground control, is as seen b
 
 ## Motor Direction Configuration
 The motor direction parameters within QGroundControl must be configured prior to operation. Follow the steps in the ***Hardware Setup*** to connect the ROV to QGroundControl. Follow the steps listed below to complete the motor configuration:
-1. Go to the Vehicle Settings page in QGroundControl and select the Motors tab in the sidebar on the left.
+1. Go to the *Vehicle Settings* page in QGroundControl and select the *Motors* tab in the sidebar on the left.
 2. Arm the BlueROV2 by clicking the switch on the page
 3. One at a time, move each slider, and make sure that the motor that spins is pushing air in the correct direction. If a motor is spinning in the wrong direction, click the corresponding checkbox under the ‘Reverse Motor Direction’ section to correct the motor rotation. To more easily detect the direction of airflow, use a strip of paper placed in front of the motor. The correct motor directions are shown below - the front indicating arrow corresponds to the dome of the electronics enclosure.
 
 ![Motor Directions](http://ardusub.com/images/vectored-frame.png)
+
+### Joystick Deadband Calibration
+The joystick's deadband is automatically set at 0 - while the ROV is connected to the GCS, configure this value by going to the *Joystick* tab, and moving the slider for exponential deadbanding. 
 
 When finished with the configuration, disarm the ROV by clicking the switch again.
 ## SOS Leak Sensor Setup
