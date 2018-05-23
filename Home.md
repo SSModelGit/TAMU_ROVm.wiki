@@ -8,5 +8,7 @@ This library is focused on the modeling and simulation of underwater ROVs. This 
 
 [ROS Pre-Dive Setup](https://github.com/SSModelGit/TAMU_ROVm/wiki/Pre-Dive-Setup-(Connecting-ROS))
 
+[Links for Dive-related Information](https://github.com/SSModelGit/TAMU_ROVm/wiki/Dive-Information)
+
 ## Modelica Setup Instructions
 To be completed.
