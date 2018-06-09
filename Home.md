@@ -10,5 +10,7 @@ This library is focused on the modeling and simulation of underwater ROVs. This 
 
 [Links for Dive-related Information](https://github.com/SSModelGit/TAMU_ROVm/wiki/Dive-Information)
 
+[Post Dive Data Analysis Instructions](https://github.com/SSModelGit/TAMU_ROVm/wiki/Post-Dive-Data-Analysis)
+
 ## Modelica Setup Instructions
 To be completed.
